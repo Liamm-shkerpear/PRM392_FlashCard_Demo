@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_marginBottom="8dp">
+
+        <androidx.cardview.widget.CardView
+            style="@style/StatCardStyle"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp">
+            <LinearLayout style="@style/StatContentStyle">
+                <TextView style="@style/StatTitleStyle" android:text="Tổng số thẻ"/>
+                <TextView
+                    android:id="@+id/txtTotalCards"
+                    style="@style/StatValueStyle"
+                    android:text="0"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            style="@style/StatCardStyle"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp">
+            <LinearLayout style="@style/StatContentStyle">
+                <TextView style="@style/StatTitleStyle" android:text="Đã học"/>
+                <TextView
+                    android:id="@+id/txtLearnedCards"
+                    style="@style/StatValueStyle"
+                    android:text="0"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <androidx.cardview.widget.CardView
+            style="@style/StatCardStyle"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp">
+            <LinearLayout style="@style/StatContentStyle">
+                <TextView style="@style/StatTitleStyle" android:text="Yêu thích"/>
+                <TextView
+                    android:id="@+id/txtFavoriteCards"
+                    style="@style/StatValueStyle"
+                    android:text="0"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            style="@style/StatCardStyle"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp">
+            <LinearLayout style="@style/StatContentStyle">
+                <TextView style="@style/StatTitleStyle" android:text="Đánh giá"/>
+                <TextView
+                    android:id="@+id/txtAverageRating"
+                    style="@style/StatValueStyle"
+                    android:text="0 ⭐"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</LinearLayout>

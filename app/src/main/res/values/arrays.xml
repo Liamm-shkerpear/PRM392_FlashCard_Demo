@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mảng cho màn hình Add/Edit/Filter -->
+    <string-array name="priority_array">
+        <item>All</item>
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="status_array">
+        <item>All</item>
+        <item>Pending</item>
+        <item>InProgress</item>
+        <item>Completed</item>
+    </string-array>
+
+    <!-- Mảng riêng cho TaskDetail -->
+    <string-array name="priority_options_detail">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="status_options_detail">
+        <item>Pending</item>
+        <item>InProgress</item>
+        <item>Completed</item>
+    </string-array>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MyFlashcardApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Màu thương hiệu -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- Nền & bề mặt -->
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+
+        <!-- Màu chữ -->
+        <item name="android:textColorPrimary">@color/colorTextPrimary</item>
+        <item name="android:textColorSecondary">@color/colorTextSecondary</item>
+
+        <!-- Icon active/inactive -->
+        <item name="colorControlActivated">@color/colorIconActive</item>
+        <item name="colorControlNormal">@color/colorIconInactive</item>
+
+        <!-- Navigation Bar & Status Bar -->
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:navigationBarColor">@color/colorSurface</item>
+    </style>
+</resources>
